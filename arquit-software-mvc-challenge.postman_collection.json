@@ -1,0 +1,340 @@
+{
+	"info": {
+		"_postman_id": "8cf593a9-091d-4f02-bf69-243317ee5b66",
+		"name": "arquit-software-mvc-challenge",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44993554"
+	},
+	"item": [
+		{
+			"name": "PF - Consultar Saldo",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_fisica\": \"Pedro Santos\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-fisica/saldo",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-fisica",
+						"saldo"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PJ - Consultar Saldo",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_juridica\": \"Empresa 123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-juridica/saldo",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-juridica",
+						"saldo"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PF - Extrato",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_fisica\": \"João Paulo Rodrigues\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-fisica/extrato",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-fisica",
+						"extrato"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PJ - Extrato",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_juridica\": \"Empresa 123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-juridica/extrato",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-juridica",
+						"extrato"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PF - Criar",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"renda_mensal\": 9999,\n    \"idade\": 56,\n    \"nome_completo\": \"Tadeu Teodoro\",\n    \"celular\": \"45 3434343\",\n    \"email\": \"tadeu@hotmail.com\",\n    \"categoria\": \"Categoria C\",\n    \"saldo\": 15250\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-fisica/criar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-fisica",
+						"criar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PJ - Criar",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"faturamento\": 10500,\n    \"idade\": 3,\n    \"nome_fantasia\": \"Empresa Qualquer\",\n    \"celular\": \"45 35444544\",\n    \"email_corporativo\": \"qualquer@hotmail.com\",\n    \"categoria\": \"Categoria A\",\n    \"saldo\": 80500\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-juridica/criar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-juridica",
+						"criar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PF - Listar",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-fisica/listar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-fisica",
+						"listar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PJ - Listar",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-juridica/listar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-juridica",
+						"listar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PF - Sacar Dinheiro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_fisica\": \"João Paulo Rodrigues\",\n    \"quantia\": 1000\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-fisica/sacar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-fisica",
+						"sacar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PJ - Sacar Dinheiro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_juridica\": \"Empresa JPR\",\n    \"quantia\": 1000\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-juridica/sacar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-juridica",
+						"sacar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PF - Depositar Dinheiro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_fisica\": \"João Paulo Rodrigues\",\n    \"quantia\": 1500\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-fisica/depositar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-fisica",
+						"depositar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PJ - Depositar Dinheiro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome_pessoa_juridica\": \"Empresa JPR\",\n    \"quantia\": 15000\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{05-arquit-software-mvc}}/pessoa-juridica/depositar",
+					"host": [
+						"{{05-arquit-software-mvc}}"
+					],
+					"path": [
+						"pessoa-juridica",
+						"depositar"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
